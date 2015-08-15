@@ -1,0 +1,11 @@
+_Written for UQx: Write101x English Grammar and Style, peer review assignment 1 on 15 August 2015_
+
+Language both binds and divides us. Not only countries as the famous G.B. Shaw quote says, but any two groups of people, big or small, down to individual level. 
+
+It is true that this double effect is the easiest to spot between speakers of different nations. Take the example of international companies. It is a comforting feeling that if you speak English, you will understand people from offices in various countries: Canada, India, Ireland, Sweden, the U.S. etc. And there is no problem while it is written English. That is, e-mails. Text chatting is a different matter with all the common abbreviations being a little different in scope and frequency from country to country.
+
+However, when it comes to speaking, you need some time to get used to language variations. First, for example you cannot really make the difference between two Indian colleagues speaking in Hindi to each other interspersed with English words, phrases, and sentences; and when they are speaking in English to you. But it can be Swedish English too, with its pronunciation of "proyect" and "yust" (instead of project and just) and typical Swedish intonation. These types of difficulties are expected and are widely known.
+
+It is also known that each profession has its own jargon. And each art and area of expertise. 
+
+But what about communities? Have you ever had the experience that on first year at university you could not catch the meaning of some of your professors' long-long and extremely complex sentences but by the time you were a senior, freshmen had the same difficulty with you? Grammatical complexity and the size of vocabulary increases with education. Also, when you leave your village or small town to work in the city, your friends and relatives may feel that you have become a different person because you speak differently: using different words, sentence structure, intonation. They may say: you speak like this or that celebrity on TV. Not meaning it as a compliment.
